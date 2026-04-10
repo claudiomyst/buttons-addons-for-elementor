@@ -1,0 +1,151 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Buttons Addons for Elementor\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-10 13:11+0000\n"
+"PO-Revision-Date: 2026-04-10 19:33+0000\n"
+"Last-Translator: \n"
+"Language-Team: Português do Brasil\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.3; wp-6.9.4; php-8.2.12\n"
+"X-Domain: buttons-addons"
+
+#. %s: Plugin name
+#: buttons-addons-for-elementor.php:54
+#, php-format
+msgid "\"%s\" requires Elementor to be installed and activated."
+msgstr "\"%s\" Requer que o Elementor esteja instalado e ativado."
+
+#: includes/widgets/advanced-button.php:18
+msgid "Advanced Button"
+msgstr "Botão Avançado"
+
+#: includes/widgets/advanced-button.php:199
+msgid "Bounce In Bottom"
+msgstr "Bounce In Bottom"
+
+#: includes/widgets/advanced-button.php:197
+msgid "Bounce In Left"
+msgstr "Bounce In Left"
+
+#: includes/widgets/advanced-button.php:196
+msgid "Bounce In Right"
+msgstr "Bounce In Right"
+
+#: includes/widgets/advanced-button.php:198
+msgid "Bounce In Top"
+msgstr "Bounce In Top"
+
+#. Name of the plugin
+#: buttons-addons-for-elementor.php:55
+msgid "Buttons Addons for Elementor"
+msgstr "Botão Avançado para Elementor"
+
+#. Description of the plugin
+msgid "Enhance Elementor with advanced button styles and icon size controls."
+msgstr ""
+"Aprimore o Elementor com estilos de botão avançados e controles de tamanho "
+"de ícone."
+
+#: includes/widgets/advanced-button.php:201
+msgid "Flip Down"
+msgstr "Flip Down"
+
+#: includes/widgets/advanced-button.php:200
+msgid "Flip Up"
+msgstr "Flip Up"
+
+#: includes/widgets/advanced-button.php:215
+msgid "Hide"
+msgstr "Esconder"
+
+#: includes/widgets/advanced-button.php:213
+msgid "Hide effects that extend beyond the button."
+msgstr "Ocultar efeitos que vão além do botão."
+
+#: includes/widgets/advanced-button.php:164
+msgid "Horizontal Position"
+msgstr "Ajustar posição horizontal"
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "https://in9ti.com"
+msgstr "https://in9ti.com"
+
+#: includes/widgets/advanced-button.php:62
+msgid "Icon"
+msgstr "Ícone"
+
+#: includes/widgets/advanced-button.php:187
+msgid "Icon Hover Animation"
+msgstr "Animação do Ícone (Hover)"
+
+#: includes/widgets/advanced-button.php:82
+msgid "Icon Size"
+msgstr "Tamanho do ícone"
+
+#. Author of the plugin
+msgid "in9ti.com"
+msgstr "in9ti.com"
+
+#: includes/widgets/advanced-button.php:192
+msgid "Jello"
+msgstr "Jello"
+
+#: includes/widgets/advanced-button.php:46
+#: includes/widgets/advanced-button.php:191
+msgid "None"
+msgstr "Nenhum"
+
+#: includes/widgets/advanced-button.php:211
+msgid "Overflow"
+msgstr "Transbordamento"
+
+#: includes/widgets/advanced-button.php:70
+msgid "Primary Color"
+msgstr "Cor primária"
+
+#: includes/widgets/advanced-button.php:193
+msgid "Pulse"
+msgstr "Pulse"
+
+#: includes/widgets/advanced-button.php:118
+msgid "Rotate"
+msgstr "Rotacionar"
+
+#: includes/widgets/advanced-button.php:214
+msgid "Show"
+msgstr "Mostrar"
+
+#: includes/widgets/advanced-button.php:195
+msgid "Spin In"
+msgstr "Spin In"
+
+#: includes/widgets/advanced-button.php:42
+msgid "Text Animation"
+msgstr "Animação de texto"
+
+#: includes/widgets/advanced-button.php:49
+msgid "Text bounce"
+msgstr "Text bounce"
+
+#: includes/widgets/advanced-button.php:48
+msgid "Text replace bottom"
+msgstr "Text replace bottom"
+
+#: includes/widgets/advanced-button.php:47
+msgid "Text replace top"
+msgstr "Text replace top"
+
+#: includes/widgets/advanced-button.php:141
+msgid "Vertical Position"
+msgstr "Ajustar posição vertical"
+
+#: includes/widgets/advanced-button.php:194
+msgid "Zoom In"
+msgstr "Zoom In"

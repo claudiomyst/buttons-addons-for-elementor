@@ -1,0 +1,166 @@
+.elementor-element.elementor-widget-advanced-button {
+    line-height: 0.8;
+}
+.elementor-button-content-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.elementor-button-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.elementor-widget-advanced-button:not(.elementor-button-icon-overflow-yes) .elementor-button {
+    overflow: hidden;
+}
+
+/*** ICON HOVER ANIMATIONS ***/
+
+/* --- Jello --- */
+@keyframes icon-jello {
+    0%   { transform: scale3d(1, 1, 1); }
+    30%  { transform: scale3d(1.25, 0.75, 1); }
+    40%  { transform: scale3d(0.75, 1.25, 1); }
+    50%  { transform: scale3d(1.15, 0.85, 1); }
+    65%  { transform: scale3d(0.95, 1.05, 1); }
+    75%  { transform: scale3d(1.05, 0.95, 1); }
+    100% { transform: scale3d(1, 1, 1); }
+}
+.elementor-button-icon-hover-jello .elementor-button:hover .elementor-button-icon {
+    animation: icon-jello 0.6s ease both;
+}
+
+/* --- Pulse --- */
+@keyframes icon-pulse {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+.elementor-button-icon-hover-pulse .elementor-button:hover .elementor-button-icon {
+    animation: icon-pulse 0.6s ease both;
+}
+
+/* --- Zoom In --- */
+@keyframes icon-zoom-in {
+    0%   { transform: scale(2); filter: blur(4px); opacity: 0; }
+    100% { transform: scale(1); filter: blur(0px); opacity: 1; }
+}
+.elementor-button-icon-hover-zoom-in .elementor-button:hover .elementor-button-icon {
+    animation: icon-zoom-in 0.4s cubic-bezier(0.470, 0.000, 0.745, 0.715) both;
+}
+
+/* --- Spin In --- */
+@keyframes icon-spin-in {
+    0% { transform: rotate(-540deg) scale(0); opacity: 0; }
+    100% { transform: rotate(0) scale(1); opacity: 1; }
+}
+.elementor-button-icon-hover-spin-in .elementor-button:hover .elementor-button-icon{
+	animation: icon-spin-in 0.6s ease-out both;
+}
+
+/* --- Bounce In Right --- */
+@keyframes bounce-in-right {
+    0% { transform: scale(0); }
+    20% { transform: scale(1.2); }
+    48% { transform: scale(1); }
+    50% { transform: translateZ(35px) translateX(20px); opacity: 0; }
+    100% { transform: translateZ(0) translateX(0); opacity: 1; }
+}
+.elementor-button-icon-hover-bounce-in-right .elementor-button:hover .elementor-button-icon{
+	animation: bounce-in-right 0.9s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+/* --- Bounce In Left --- */
+@keyframes bounce-in-left {
+    0% { transform: scale(0); }
+    20% { transform: scale(1.2); }
+    48% { transform: scale(1); }
+    50% { transform: translateZ(-35px) translateX(-20px); opacity: 0; }
+    100% { transform: translateZ(0) translateX(0); opacity: 1; }
+}
+.elementor-button-icon-hover-bounce-in-left .elementor-button:hover .elementor-button-icon{
+	animation: bounce-in-left 0.9s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+/* --- Bounce In Top --- */
+@keyframes bounce-in-top {
+    0% { transform: scale(0); }
+    20% { transform: scale(1.2); }
+    48% { transform: scale(1); }
+    50% { transform: translateY(-35px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+.elementor-button-icon-hover-bounce-in-top .elementor-button:hover .elementor-button-icon{
+	animation: bounce-in-top 0.9s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+/* --- Bounce In Bottom --- */
+@keyframes bounce-in-bottom {
+    0% { transform: scale(0); }
+    20% { transform: scale(1.2); }
+    48% { transform: scale(1); }
+    50% { transform: translateY(35px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+.elementor-button-icon-hover-bounce-in-bottom .elementor-button:hover .elementor-button-icon{
+	animation: bounce-in-bottom 0.9s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+/* --- Flip Up --- */
+@keyframes flip-up {
+    0%   { transform: translateY(0); opacity: 1; }
+    40%  { transform: translateY(-20px); opacity: 0; }
+    41%  { transform: translateY(20px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+.elementor-button-icon-hover-flip-up .elementor-button:hover .elementor-button-icon {
+    animation: flip-up 0.6s ease forwards;
+}
+
+/* --- Flip Down --- */
+@keyframes flip-down {
+    0%   { transform: translateY(0); opacity: 1; }
+    40%  { transform: translateY(20px); opacity: 0; }
+    41%  { transform: translateY(-20px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+.elementor-button-icon-hover-flip-down .elementor-button:hover .elementor-button-icon {
+    animation: flip-down 0.6s ease forwards;
+}
+
+/*** TEXT HOVER ANIMATIONS ***/
+
+/* --- Text replace vertical top --- */
+@keyframes text-replace-vertical-top {
+    0%   { transform: translateY(0); opacity: 1; }
+    40%  { transform: translateY(-10px); opacity: 0; }
+    41%  { transform: translateY(10px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+.elementor-button-advanced-animation-text-replace-top .elementor-button:hover .elementor-button-text {
+    animation: text-replace-vertical-top 0.6s ease forwards;
+}
+
+/* --- Text replace vertical bottom --- */
+@keyframes text-replace-vertical-bottom {
+    0%   { transform: translateY(0); opacity: 1; }
+    40%  { transform: translateY(10px); opacity: 0; }
+    41%  { transform: translateY(-10px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+.elementor-button-advanced-animation-text-replace-bottom .elementor-button:hover .elementor-button-text {
+    animation: text-replace-vertical-bottom 0.6s ease forwards;
+}
+
+/* --- Texto bounce --- */
+@keyframes text-bounce {
+    0% { transform: scale(1); }
+    30% { transform: scale(1.2, 0.8); }
+    50% { transform: scale(0.95, 1.05); }
+    70% { transform: scale(1.05, 0.95); }
+    100% { transform: scale(1); }
+}
+.elementor-button-advanced-animation-text-bounce .elementor-button:hover .elementor-button-text {
+    animation: text-bounce 0.6s ease;
+}

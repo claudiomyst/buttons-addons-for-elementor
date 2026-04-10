@@ -1,0 +1,17 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Arquivos de debug WordPress
+*.log
+debug.log
+
+# Dependências (se usar Composer)
+/vendor/
+
+# Arquivos de build locais
+node_modules/
